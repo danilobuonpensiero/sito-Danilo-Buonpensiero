@@ -8,6 +8,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/"/>
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/en/</loc>
@@ -16,6 +17,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/"/>
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/es/</loc>
@@ -24,6 +26,16 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/"/>
+  </url>
+  <url>
+    <loc>https://www.danilobuonpensiero.com/fr/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/"/>
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/portfolio/</loc>
@@ -32,6 +44,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/portfolio/"/>
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/en/portfolio/</loc>
@@ -40,6 +53,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/portfolio/"/>
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/es/portfolio/</loc>
@@ -48,5 +62,15 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://www.danilobuonpensiero.com/fr/portfolio/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/portfolio/"/>
   </url>
 </urlset>

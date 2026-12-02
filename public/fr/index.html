@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danilo Buonpensiero | Communication & PR Specialist</title>
+<meta name="description" content="Danilo Buonpensiero – Communication & PR Specialist, Content Editor, Social Media Manager. Relations presse, réseaux sociaux et stratégie de contenu, avec deux études de cas sur Pianeta Serie B et Kings League Italia.">
+<link rel="canonical" href="https://www.danilobuonpensiero.com/fr/">
+<meta name="theme-color" content="#EDE4D3">
+
+<link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/">
+<link rel="alternate" hreflang="en" href="https://www.danilobuonpensiero.com/en/">
+<link rel="alternate" hreflang="es" href="https://www.danilobuonpensiero.com/es/">
+<link rel="alternate" hreflang="fr" href="https://www.danilobuonpensiero.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://www.danilobuonpensiero.com/">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.danilobuonpensiero.com/fr/">
+<meta property="og:title" content="Danilo Buonpensiero | Communication & PR Specialist">
+<meta property="og:description" content="Communication & PR Specialist, Content Editor, Social Media Manager. Relations presse, réseaux sociaux et stratégie de contenu, avec deux études de cas sur Pianeta Serie B et Kings League Italia.">
+<meta property="og:image" content="https://www.danilobuonpensiero.com/danilo.jpg">
+<meta property="og:locale" content="fr_FR">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Danilo Buonpensiero | Communication & PR Specialist">
+<meta name="twitter:description" content="Communication & PR Specialist, Content Editor, Social Media Manager. Relations presse, réseaux sociaux et stratégie de contenu, avec deux études de cas sur Pianeta Serie B et Kings League Italia.">
+<meta name="twitter:image" content="https://www.danilobuonpensiero.com/danilo.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Danilo Buonpensiero",
+  "jobTitle": "Communication & PR Specialist",
+  "url": "https://www.danilobuonpensiero.com/fr/",
+  "email": "mailto:dbuonpensiero@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/danilo-buonpensiero/",
+    "https://www.instagram.com/danilobuonpensiero_/"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"></noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+<style>
+  :root{
+    --bg:#EDE4D3;
+    --bg-soft:#F5EFE3;
+    --ink:#0A0A0A;
+    --yellow:#FFE500;
+    --green:#6FBF73;
+    --ink-60: rgba(10,10,10,0.6);
+    --ink-40: rgba(10,10,10,0.4);
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+
+  html, body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    width:100%;
+  }
+
+  a{ color:inherit; text-decoration:none; }
+
+  /* ---------- LOADING SCREEN ---------- */
+  #loading-screen{
+    position:fixed;
+    inset:0;
+    background:var(--bg);
+    z-index:500;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+  }
+
+  #loading-brand{
+    font-family:'Cormorant Garamond', serif;
+    font-size:48px;
+    font-weight:500;
+    color:var(--ink);
+    letter-spacing:2px;
+    margin-bottom:32px;
+    text-align:center;
+    padding:0 24px;
+  }
+
+  #loading-bar-track{
+    width:200px;
+    height:2px;
+    background:rgba(10,10,10,0.12);
+    overflow:hidden;
+  }
+
+  #loading-bar-fill{
+    width:0%;
+    height:100%;
+    background:var(--ink);
+    transition:width 0.15s ease-out;
+  }
+
+  #loading-text{
+    margin-top:18px;
+    font-family:'Inter', sans-serif;
+    font-size:12px;
+    color:var(--ink);
+    opacity:0.5;
+    letter-spacing:0.5px;
+  }
+
+  /* ---------- FIXED HEADER ---------- */
+  #site-header{
+    position:fixed;
+    top:0; left:0; right:0;
+    height:64px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 40px;
+    background:transparent;
+    border:none;
+    z-index:200;
+  }
+
+  #site-header .brand{
+    font-family:'Cormorant Garamond', serif;
+    font-size:18px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    color:var(--ink);  white-space:nowrap;
+  }
+
+  #site-header .nav-contact{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:var(--ink-60);
+    cursor:pointer;
+    transition:color 0.25s ease;
+  }
+  #site-header .nav-contact:hover{ color:var(--ink); }
+
+  .nav-group{ display:flex; align-items:center; gap:24px; }
+
+  .lang-switch-group{ display:flex; align-items:center; gap:12px; }
+  .lang-switch-group a,
+  .lang-switch-group span{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    transition:color 0.25s ease;
+  }
+  .lang-switch-group a{ color:var(--ink-60); }
+  .lang-switch-group a:hover{ color:var(--ink); }
+  .lang-switch-group span{ color:var(--ink); font-weight:600; }
+  .brand-short{ display:none; }
+
+  /* ---------- SCROLL PROGRESS BAR ---------- */
+  #scroll-progress-track{
+    position:fixed;
+    top:0; right:0;
+    width:2px;
+    height:100vh;
+    background:rgba(10,10,10,0.1);
+    z-index:200;
+  }
+
+  #scroll-progress-fill{
+    position:absolute;
+    top:0; left:0;
+    width:100%;
+    height:0%;
+    background:rgba(10,10,10,0.8);
+  }
+
+  /* ---------- HERO / SCROLL VIDEO ---------- */
+  #hero{
+    position:relative;
+    height:400vh;
+    width:100%;
+    background:var(--bg);
+  }
+
+  #hero-sticky{
+    position:sticky;
+    top:0;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+  }
+
+  #hero-canvas{
+    display:block;
+    width:100vw;
+    height:100vh;
+    background:var(--bg);
+  }
+
+  .overlay{
+    position:absolute;
+    opacity:0;
+    pointer-events:none;
+    z-index:100;
+    will-change:opacity;
+  }
+
+  .ov-main{
+    font-family:'Cormorant Garamond', serif;
+    font-weight:500;
+    font-size:64px;
+    color:var(--ink);
+    opacity:0.95;
+    line-height:1.1;
+    text-shadow:0 2px 12px rgba(237,228,211,0.6);
+  }
+
+  .ov-sub{
+    font-family:'Cormorant Garamond', serif;
+    font-weight:400;
+    font-style:italic;
+    font-size:24px;
+    color:var(--ink);
+    opacity:0.7;
+    margin-top:8px;
+    text-shadow:0 2px 12px rgba(237,228,211,0.6);
+  }
+
+  .ov-roles{
+    font-family:'Cormorant Garamond', serif;
+    font-weight:400;
+    font-style:italic;
+    font-size:24px;
+    color:var(--ink);
+    opacity:0.7;
+    margin-top:2px;
+    text-shadow:0 2px 12px rgba(237,228,211,0.6);
+  }
+
+  #ov-brand{
+    top:8%;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+  }
+
+  #ov-story{
+    left:10%;
+    bottom:15%;
+    max-width:44%;
+  }
+
+  #ov-values{
+    right:10%;
+    top:38%;
+    max-width:44%;
+    text-align:right;
+  }
+
+  #ov-stack{
+    left:10%;
+    top:50%;
+    transform:translateY(-50%);
+  }
+
+  #ov-stack .ov-main{
+    display:block;
+    margin-bottom:6px;
+  }
+
+  #ov-harmony{
+    left:10%;
+    bottom:8%;
+    max-width:44%;
+    text-align:left;
+  }
+
+  /* ---------- EXPERTISE SECTION ---------- */
+  #expertise{
+    position:relative;
+    background:var(--bg);
+    padding:140px 60px;
+    z-index:1;
+  }
+
+  .section-eyebrow{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    color:var(--ink-60);
+    text-align:center;
+    margin-bottom:20px;
+  }
+
+  .section-title{
+    font-family:'Cormorant Garamond', serif;
+    font-size:48px;
+    font-weight:500;
+    color:var(--ink);
+    text-align:center;
+    margin-bottom:80px;
+  }
+
+  .card-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:2px;
+    max-width:1400px;
+    margin:0 auto;
+  }
+
+  .card{
+    position:relative;
+    background:var(--bg-soft);
+    border:1px solid var(--ink);
+    padding:48px;
+    transition:box-shadow 0.4s ease, transform 0.4s ease;
+  }
+
+  .card.accent-yellow:hover{
+    box-shadow:0 0 0 2px var(--yellow) inset;
+    transform:translateY(-4px);
+  }
+  .card.accent-green:hover{
+    box-shadow:0 0 0 2px var(--green) inset;
+    transform:translateY(-4px);
+  }
+
+  .badge{
+    position:absolute;
+    top:24px;
+    right:24px;
+    font-family:'Inter', sans-serif;
+    font-size:10px;
+    letter-spacing:1.5px;
+    color:var(--ink);
+    background:var(--yellow);
+    padding:5px 10px;
+  }
+
+  .card-title{
+    font-family:'Cormorant Garamond', serif;
+    font-size:32px;
+    font-weight:500;
+    margin-bottom:8px;
+    color:var(--ink);
+  }
+
+  .card-subtitle{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:var(--ink-60);
+    margin-bottom:24px;
+  }
+
+  .card-description{
+    font-family:'Inter', sans-serif;
+    font-size:14px;
+    line-height:1.6;
+    color:rgba(10,10,10,0.75);
+    margin-bottom:24px;
+  }
+
+  .card-services{
+    font-family:'Inter', sans-serif;
+    font-size:14px;
+    font-style:italic;
+    color:var(--ink-60);
+    margin-bottom:0;
+  }
+
+  .card-accent-line{
+    width:40px;
+    height:3px;
+    margin-bottom:28px;
+  }
+  .accent-yellow .card-accent-line{ background:var(--yellow); }
+  .accent-green .card-accent-line{ background:var(--green); }
+
+  .card-logo{
+    height:36px;
+    width:auto;
+    max-width:130px;
+    object-fit:contain;
+    object-position:left center;
+    margin-bottom:20px;
+    display:block;
+  }
+
+  /* ---------- WORK SECTION ---------- */
+  #work{
+    position:relative;
+    background:var(--bg);
+    padding:140px 60px;
+    z-index:1;
+  }
+
+  .work-card-image{
+    width:100%;
+    aspect-ratio:16/10;
+    object-fit:cover;
+    background:var(--bg-soft);
+    margin-bottom:24px;
+    display:block;
+    opacity:0;
+    transition:opacity 0.4s ease;
+  }
+  .work-card-image.loaded{ opacity:1; }
+
+  .work-card-date{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:var(--ink-60);
+    margin-bottom:8px;
+  }
+
+  .work-card-link{
+    display:inline-block;
+    margin-top:16px;
+    font-family:'Inter', sans-serif;
+    font-size:13px;
+    text-decoration:underline;
+    color:var(--ink);
+  }
+
+
+  .work-more{
+    text-align:center;
+    margin-top:56px;
+  }
+  .work-more a{
+    display:inline-block;
+    font-family:'Inter', sans-serif;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:var(--ink);
+    border-bottom:1px solid var(--ink);
+    padding-bottom:7px;
+    transition:opacity 0.25s ease;
+  }
+  .work-more a:hover{ opacity:0.55; }
+
+
+  .work-more-note{
+    max-width:640px;
+    margin:18px auto 0;
+    text-align:center;
+    font-family:'Inter', sans-serif;
+    font-size:13px;
+    line-height:1.7;
+    color:var(--ink-60);
+  }
+  .work-more-note a{ color:var(--ink); border-bottom:1px solid rgba(10,10,10,0.3); }
+  .work-more-note a:hover{ border-bottom-color:var(--ink); }
+
+  .card-monogram{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    height:36px;
+    min-width:36px;
+    padding:0 12px;
+    margin-bottom:20px;
+    border:1px solid var(--ink);
+    font-family:'Cormorant Garamond', serif;
+    font-size:15px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--ink);
+  }
+
+  /* ---------- JOURNEY & PROJECTS SECTIONS ---------- */
+  #journey, #projects{
+    position:relative;
+    background:var(--bg);
+    padding:140px 60px;
+    z-index:1;
+  }
+
+  .section-note{
+    font-family:'Inter', sans-serif;
+    font-size:14px;
+    color:var(--ink-60);
+    text-align:center;
+    max-width:600px;
+    margin:-56px auto 64px;
+  }
+
+  .cert-label{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    color:var(--ink-60);
+    text-align:center;
+    margin:64px auto 0;
+  }
+
+  .cert-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:16px;
+    max-width:1100px;
+    margin:24px auto 0;
+  }
+
+  .cert-item{
+    flex:1 1 240px;
+    max-width:280px;
+    border:1px solid rgba(10,10,10,0.15);
+    padding:20px 24px;
+    background:var(--bg-soft);
+  }
+
+  .cert-name{
+    font-family:'Cormorant Garamond', serif;
+    font-size:19px;
+    font-weight:500;
+    color:var(--ink);
+    margin-bottom:4px;
+  }
+
+  .cert-meta{
+    font-family:'Inter', sans-serif;
+    font-size:12px;
+    color:var(--ink-60);
+  }
+
+  /* ---------- CONTACT SECTION ---------- */
+  #contact{
+    background:var(--ink);
+    color:var(--bg);
+    padding:140px 60px 120px;
+  }
+
+  .contact-inner{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+  }
+
+  .contact-eyebrow{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    color:var(--yellow);
+    margin-bottom:20px;
+  }
+
+  .contact-title{
+    font-family:'Cormorant Garamond', serif;
+    font-size:56px;
+    font-weight:500;
+    color:var(--bg);
+    margin-bottom:16px;
+  }
+
+  .contact-subtext{
+    font-family:'Inter', sans-serif;
+    font-size:15px;
+    line-height:1.6;
+    color:rgba(237,228,211,0.6);
+    margin-bottom:56px;
+    max-width:520px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .contact-grid{
+    display:grid;
+    grid-template-columns:0.8fr 1.2fr;
+    gap:56px;
+    align-items:center;
+    max-width:900px;
+    margin:0 auto;
+    text-align:left;
+  }
+
+  .contact-photo img{
+    width:100%;
+    aspect-ratio:4 / 5;
+    object-fit:cover;
+    display:block;
+    filter:grayscale(100%);
+    transition:filter 0.5s ease;
+  }
+  .contact-photo img:hover{ filter:grayscale(0%); }
+
+  #contact-form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px 40px;
+    text-align:left;
+  }
+
+  .field-full{ grid-column:1 / -1; }
+
+  #contact-form label{
+    display:block;
+    font-family:'Inter', sans-serif;
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:rgba(237,228,211,0.5);
+    margin-bottom:8px;
+  }
+
+  #contact-form input,
+  #contact-form textarea{
+    width:100%;
+    background:transparent;
+    border:none;
+    border-bottom:1px solid rgba(237,228,211,0.25);
+    color:var(--bg);
+    font-family:'Inter', sans-serif;
+    font-size:15px;
+    padding:8px 2px;
+    outline:none;
+    transition:border-color 0.25s ease;
+    resize:none;
+  }
+  #contact-form textarea{ min-height:70px; }
+
+  #contact-form input:focus,
+  #contact-form textarea:focus{ border-bottom-color:var(--yellow); }
+
+  #contact-form input::placeholder,
+  #contact-form textarea::placeholder{ color:rgba(237,228,211,0.3); }
+
+  .contact-submit-wrap{ grid-column:1 / -1; text-align:center; margin-top:12px; }
+
+  .consent-row{ margin-top:4px; }
+  .consent-label{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    font-family:'Inter', sans-serif;
+    font-size:13px;
+    line-height:1.5;
+    color:rgba(237,228,211,0.7);
+    cursor:pointer;
+  }
+  .consent-label input[type="checkbox"]{
+    margin-top:3px;
+    width:15px;
+    height:15px;
+    accent-color:var(--yellow);
+    flex-shrink:0;
+    cursor:pointer;
+  }
+  .consent-label a{ color:var(--yellow); text-decoration:underline; }
+
+  .btn-solid{
+    display:inline-block;
+    padding:16px 48px;
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    background:var(--yellow);
+    color:var(--ink);
+    border:none;
+    cursor:pointer;
+    transition:opacity 0.25s ease;
+  }
+  .btn-solid:hover{ opacity:0.85; }
+
+  /* ---------- BOOKING BLOCK ---------- */
+  .booking-divider{
+    max-width:640px;
+    margin:80px auto 0;
+    border-top:1px solid rgba(237,228,211,0.15);
+    padding-top:72px;
+  }
+
+  .booking-title{
+    font-family:'Cormorant Garamond', serif;
+    font-size:36px;
+    font-weight:500;
+    color:var(--bg);
+    margin-bottom:12px;
+  }
+
+  .booking-subtext{
+    font-family:'Inter', sans-serif;
+    font-size:14px;
+    color:rgba(237,228,211,0.55);
+    margin-bottom:36px;
+  }
+
+  .btn-outline-light{
+    display:inline-block;
+    padding:16px 48px;
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    background:transparent;
+    color:var(--bg);
+    border:1px solid rgba(237,228,211,0.4);
+    cursor:pointer;
+    transition:background 0.25s ease, color 0.25s ease;
+  }
+  .btn-outline-light:hover{
+    background:var(--bg);
+    color:var(--ink);
+  }
+
+
+  .page-updated{
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    color:rgba(237,228,211,0.35);
+    text-align:center;
+    padding-top:28px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  #site-footer{
+    background:var(--ink);
+    padding:0 60px 56px;
+  }
+
+  .footer-links{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    max-width:900px;
+    margin:0 auto;
+    padding-top:40px;
+    border-top:1px solid rgba(237,228,211,0.12);
+    font-family:'Inter', sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    color:rgba(237,228,211,0.45);
+    flex-wrap:wrap;
+  }
+  .footer-links a{ transition:color 0.25s ease; }
+  .footer-links a:hover{ color:var(--yellow); }
+
+  /* ---------- ABOUT SECTION ---------- */
+  #about{
+    position:relative;
+    background:var(--bg);
+    padding:140px 60px;
+    z-index:1;
+  }
+
+  .about-grid{
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    gap:80px;
+    max-width:1200px;
+    margin:0 auto;
+    align-items:start;
+  }
+
+  .about-text p{
+    font-family:'Inter', sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    color:rgba(10,10,10,0.75);
+    margin-bottom:24px;
+  }
+
+  .about-tools{
+    font-size:13px !important;
+    font-style:italic;
+    color:var(--ink-60) !important;
+  }
+  .about-tools strong{ font-style:normal; color:var(--ink); }
+
+  .about-stats{
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+  }
+
+  .stat-block{
+    border-left:2px solid var(--yellow);
+    padding-left:24px;
+  }
+
+  .stat-number{
+    font-family:'Cormorant Garamond', serif;
+    font-size:48px;
+    font-weight:500;
+    color:var(--ink);
+    line-height:1;
+    margin-bottom:10px;
+  }
+
+  .stat-label{
+    font-family:'Inter', sans-serif;
+    font-size:14px;
+    line-height:1.6;
+    color:var(--ink-60);
+  }
+
+  .about-open{
+    max-width:1200px;
+    margin:56px auto 0;
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    font-size:20px;
+    color:var(--ink-60);
+    text-align:center;
+  }
+
+  @media (max-width:760px){
+    .brand-full{ display:none; }
+    .brand-short{ display:inline; }
+    .nav-group{ gap:16px; }
+    #site-header .nav-contact{ font-size:10px; letter-spacing:1.2px; }
+    .lang-switch-group{ gap:9px; }
+    .lang-switch-group a,
+    .lang-switch-group span{ font-size:10px; letter-spacing:1.2px; }
+  }
+
+  @media (max-width:900px){
+    .about-grid{ grid-template-columns:1fr; gap:48px; }
+    .card-grid{ grid-template-columns:1fr; }
+    .contact-grid{ grid-template-columns:1fr; gap:40px; }
+    .contact-photo{ max-width:280px; margin:0 auto; }
+    #contact-form{ grid-template-columns:1fr; }
+    .ov-main{ font-size:40px; }
+    .ov-sub{ font-size:18px; }
+    .contact-title{ font-size:40px; }
+    #ov-story, #ov-values, #ov-harmony{ max-width:80%; }
+    #site-header{ padding:0 24px; }
+    #about, #expertise, #contact{ padding-left:24px; padding-right:24px; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    #hero{ height:100vh; }
+    #hero-sticky{ position:relative; }
+    .overlay{ opacity:1 !important; }
+  }
+</style>
+<noscript><style>
+  /* la schermata di caricamento la rimuove il JavaScript: senza, coprirebbe
+     per sempre il contenuto, che invece e' gia' tutto nel DOM iniziale */
+  #loading-screen{ display:none !important; }
+</style></noscript>
+</head>
+<body>
+
+  <div id="loading-screen">
+    <div id="loading-brand">DANILO BUONPENSIERO</div>
+    <div id="loading-bar-track"><div id="loading-bar-fill"></div></div>
+    <div id="loading-text">Un instant…</div>
+  </div>
+
+  <header id="site-header">
+    <div class="brand"><span class="brand-full">DANILO BUONPENSIERO</span><span class="brand-short">DB</span></div>
+    <div class="nav-group">
+      <a class="nav-contact" href="/fr/portfolio/">PORTFOLIO</a>
+      <a class="nav-contact" href="#contact">CONTACT</a>
+      <div class="lang-switch-group">
+        <a href="/" hreflang="it" aria-label="Passa all'italiano">IT</a>
+        <a href="/en/" hreflang="en" aria-label="Switch to English">EN</a>
+        <a href="/es/" hreflang="es" aria-label="Cambiar a espa&ntilde;ol">ES</a>
+        <span aria-current="true">FR</span>
+      </div>
+    </div>
+  </header>
+
+  <div id="scroll-progress-track"><div id="scroll-progress-fill"></div></div>
+
+  <main>
+  <section id="hero">
+    <div id="hero-sticky">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="overlay" id="ov-brand" data-start="0">
+        <h1 class="ov-main">DANILO BUONPENSIERO</h1>
+        <p class="ov-roles" style="margin-top:12px;">Communication &amp; PR Specialist</p>
+        <p class="ov-roles">Content Editor</p>
+        <p class="ov-roles">Social Media Manager</p>
+      </div>
+
+      <div class="overlay" id="ov-story" data-start="15">
+        <h2 class="ov-main">Communication stratégique.</h2>
+        <p class="ov-sub">Là où le récit rencontre la stratégie.</p>
+      </div>
+
+      <div class="overlay" id="ov-values" data-start="30">
+        <h2 class="ov-main">Social, RP, contenus.</h2>
+        <p class="ov-sub">Marketing, territoire, événements.</p>
+      </div>
+
+      <div id="ov-stack">
+        <h2 class="overlay ov-main" data-start="55">Écouter.</h2>
+        <h2 class="overlay ov-main" data-start="60">Construire.</h2>
+        <h2 class="overlay ov-main" data-start="64">Amplifier.</h2>
+      </div>
+
+      <div class="overlay" id="ov-harmony" data-start="65">
+        <h2 class="ov-main">Le sport comme territoire.</h2>
+        <p class="ov-sub">Communication environnementale, un héritage pour l’avenir.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-eyebrow">À PROPOS</div>
+    <div class="section-title">Comprendre une histoire. La porter aux bonnes personnes.</div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Mon parcours a commencé dans l’édition, quand communiquer voulait dire écrire&nbsp;: chercher une information, la vérifier, la restituer à un public. De là, le métier s’est élargi par étapes — d’abord vers les relations presse et les médias, puis vers les contenus numériques et les réseaux sociaux, enfin vers la stratégie qui relie les deux.</p>
+
+        <p>Neuf ans plus tard, l’essentiel n’a pas changé&nbsp;: comprendre une histoire et la porter aux bonnes personnes. Ce sont les outils et l’échelle qui ont changé — des salles de presse aux fils des réseaux sociaux, d’un article au plan éditorial d’une marque.</p>
+
+        <p>J’ai géré la communication et les relations presse de <strong>Kings League Italia</strong>, le marché italien d’une ligue internationale de sport-spectacle née en Espagne. J’ai collaboré à la stratégie de contenu de la plateforme OTT <strong>Mediaset Infinity</strong>. J’ai contribué à définir l’identité éditoriale de <strong>Pianeta Serie B</strong>, un média dont la communauté compte des centaines de milliers d’abonnés.</p>
+
+        <p class="about-tools"><strong>Outils&nbsp;:</strong> WordPress &middot; Adobe Photoshop, Premiere, Illustrator, After Effects &middot; CapCut &middot; Canva &middot; Meta Business Suite &middot; Google Analytics &middot; HubSpot &middot; IA générative (Claude, ChatGPT, Gemini, Higgsfield, ElevenLabs, Nano Banana)</p>
+        <p class="about-tools"><strong>Langues&nbsp;:</strong> Italien (langue maternelle) &middot; Anglais (capacité professionnelle complète) &middot; Espagnol (capacité professionnelle complète) &middot; Français (notions)</p>
+      </div>
+
+      <div class="about-stats">
+        <div class="stat-block">
+          <div class="stat-number">35&nbsp;000 &rarr; 75&nbsp;000</div>
+          <p class="stat-label">abonnés cumulés sur les plateformes de Pianeta Serie B (févr. 2023 &ndash; sept. 2026), +20&nbsp;% d’engagement et +70&nbsp;% de comptes touchés.</p>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">+500</div>
+          <p class="stat-label">mentions dans les médias nationaux et internationaux en 7 mois pour Kings League Italia, avec plus de 150 communiqués de presse et plus de 20 journées de match avec accréditations gérées.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="about-open">Ouvert à des postes en communication, RP, réseaux sociaux, contenus et marketing, en priorité dans le sport business, les médias et le divertissement.</p>
+  </section>
+
+  <section id="expertise">
+    <div class="section-eyebrow">COMPÉTENCES</div>
+    <div class="section-title">Là où j’apporte de la valeur.</div>
+
+    <div class="card-grid">
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <div class="card-title">Médias &amp; RP</div>
+        <div class="card-subtitle">Relations presse &middot; Relations médias</div>
+        <p class="card-description">Gestion des relations presse, stratégie médias et communication corporate. Coordination éditoriale sur des circuits sportifs multiplateformes.</p>
+        <p class="card-services">Communiqués de presse &middot; Relations médias &middot; Coordination éditoriale</p>
+      </div>
+
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <div class="card-title">Digital &amp; Contenus</div>
+        <div class="card-subtitle">Réseaux sociaux &middot; Édition</div>
+        <p class="card-description">Stratégie social media, community building et storytelling pour les publics du sport. Édition de contenus et production éditoriale sur plusieurs canaux.</p>
+        <p class="card-services">Stratégie social media &middot; Communauté &middot; Édition de contenus</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="card-title">Marketing &amp; Territoire</div>
+        <div class="card-subtitle">Sport business &middot; Durabilité</div>
+        <p class="card-description">Marketing sportif, tourisme sportif et communication de la durabilité. Branding territorial pour clubs, fédérations et destinations.</p>
+        <p class="card-services">Marketing sportif &middot; Tourisme sportif &middot; Durabilité</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="section-eyebrow">TRAVAUX RÉCENTS</div>
+    <div class="section-title">Projets récents.</div>
+    <div class="card-grid">
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <img class="card-logo" src="/images/logo-psb.jpg" alt="Pianeta Serie B">
+        <div class="work-card-date">Juil. 2017 &ndash; Aujourd’hui</div>
+        <div class="card-title">Pianeta Serie B</div>
+        <div class="card-subtitle">Content Editor</div>
+        <p class="card-description">Production quotidienne de contenus éditoriaux sur le championnat de Serie B&nbsp;: articles, interviews et reportages sur le terrain. Gestion autonome du workflow sur WordPress et optimisation SEO des contenus.</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <img class="card-logo" src="/images/logo-psb.jpg" alt="Pianeta Serie B">
+        <div class="work-card-date">Févr. 2023 &ndash; Aujourd’hui</div>
+        <div class="card-title">Pianeta Serie B</div>
+        <div class="card-subtitle">Social Media &amp; Community Manager</div>
+        <p class="card-description">Gestion stratégique d’Instagram, Facebook et TikTok&nbsp;: formats, calendrier éditorial, production de vidéos natives et community management. Résultats&nbsp;: d’environ 35&nbsp;000 à plus de 75&nbsp;000 abonnés cumulés sur les plateformes, +20&nbsp;% d’engagement moyen, plus de 3 millions de vues mensuelles sur les contenus.</p>
+      </div>
+
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <img class="card-logo" src="/images/logo-pianetachampions.jpg" alt="Pianeta Champions">
+        <div class="work-card-date">Nov. 2023 &ndash; Aujourd’hui</div>
+        <div class="card-title">Pianeta Champions</div>
+        <div class="card-subtitle">Content Editor UEFA &middot; en partenariat avec OneFootball</div>
+        <p class="card-description">Rédaction de contenus sur le football européen et les compétitions UEFA. Application de logiques SEO et coordination cross-canal entre le site et les réseaux sociaux.</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">En cours</div>
+        <div class="card-title">Conseil à des talents du sport</div>
+        <div class="card-subtitle">Agence liée à Pianeta Serie B</div>
+        <p class="card-description">Gestion de la communication de talents du sport, dont des entraîneurs et des joueurs&nbsp;: positionnement public, gestion des prises de parole dans les médias et présence numérique. Relation directe et continue avec le client, du brief à l’exécution.</p>
+      </div>
+
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <img class="card-logo" src="/images/logo-kingsleague.jpg" alt="Kings League">
+        <div class="work-card-date">Déc. 2024 &ndash; Juil. 2025</div>
+        <div class="card-title">Kings League Italia</div>
+        <div class="card-subtitle">Communications Specialist</div>
+        <p class="card-description">Relations presse, relations médias et accréditations pour la Kings League en Italie. Plan éditorial, interviews exclusives, stratégies de marketing d’influence et production vidéo pour les événements en direct.</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="card-monogram">LGI</div>
+        <div class="work-card-date">Oct. 2023 &ndash; Oct. 2024</div>
+        <div class="card-title">LGI Sport</div>
+        <div class="card-subtitle">Content Producer &middot; équipes de jeunes de Palerme</div>
+        <p class="card-description">Captation intégrale des matchs des équipes de jeunes (Primavera, U17, U16, U15), montage de résumés et de formats courts, de la captation à la livraison des fichiers pour la TV et le web.</p>
+      </div>
+
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <img class="card-logo" src="/images/logo-mediaset.jpg" alt="Mediaset">
+        <div class="work-card-date">Janv. 2022 &ndash; Juil. 2022</div>
+        <div class="card-title">Groupe Mediaset</div>
+        <div class="card-subtitle">Streaming Content Editor &middot; Mediaset Infinity+</div>
+        <p class="card-description">Développement de stratégies éditoriales pour les contenus en streaming d’Infinity+, programmation des contenus UEFA Champions League et soin de l’expérience sur la plateforme.</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="card-monogram">ILPC</div>
+        <div class="work-card-date">Juil. 2018 &ndash; Sept. 2021</div>
+        <div class="card-title">I Love Palermo Calcio</div>
+        <div class="card-subtitle">Digital Content Editor &middot; Palermo FC</div>
+        <p class="card-description">Couverture éditoriale quotidienne du Palermo FC&nbsp;: actualités, interviews, avant-match et après-match, présence directe aux conférences de presse et aux matchs officiels.</p>
+      </div>
+    </div>
+
+    <div class="work-more"><a href="/fr/portfolio/">Voir le portfolio complet &rarr;</a></div>
+    <p class="work-more-note">Deux cas racontés en détail&nbsp;: <a href="/fr/portfolio/#case-pianeta-serie-b">comment la ligne éditoriale de Pianeta Serie B a changé</a> et <a href="/fr/portfolio/#case-kings-league">comment Kings League Italia est entrée dans les médias traditionnels</a>.</p>
+  </section>
+
+  <section id="journey">
+    <div class="section-eyebrow">MON PARCOURS</div>
+    <div class="section-title">Formation et évolution.</div>
+    <div class="card-grid">
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">Févr. 2026 &ndash; Juil. 2026</div>
+        <div class="card-title">Alma Mater Studiorum</div>
+        <div class="card-subtitle">Formation avancée «&nbsp;Sustainability Manager nello sport&nbsp;»</div>
+        <p class="card-description">Compétences opérationnelles pour la durabilité dans le sport&nbsp;: cadre juridique, gouvernance, durabilité environnementale et sociale, finance d’impact, marketing et reporting de durabilité.</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">Oct. 2023 &ndash; Avr. 2025</div>
+        <div class="card-title">Université IULM</div>
+        <div class="card-subtitle">Master en Marketing et Communication du Sport</div>
+        <p class="card-description">Parcours centré sur le marketing sportif, la gestion des médias et la communication stratégique dans le football. Mémoire&nbsp;: «&nbsp;La Lega Serie A est une media company&nbsp;: le cas de Radio TV Serie A&nbsp;».</p>
+      </div>
+
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">Janv. 2019 &ndash; Mars 2022</div>
+        <div class="card-title">Université IULM</div>
+        <div class="card-subtitle">Master (Laurea Magistrale) en Télévision, Cinéma et Nouveaux Médias</div>
+        <p class="card-description">Spécialisation en télévision, avec un approfondissement sur les nouveaux modèles de distribution audiovisuelle. Mémoire&nbsp;: «&nbsp;Les OTT et le streaming dans le sport&nbsp;: du dépassement de la télévision payante à la disruption&nbsp;».</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">2015 &ndash; 2019</div>
+        <div class="card-title">Université de Palerme</div>
+        <div class="card-subtitle">Licence en Sciences de la Communication pour les Médias et les Institutions</div>
+        <p class="card-description">Étude des langages de la communication, des médias numériques et du journalisme contemporain. Mémoire&nbsp;: «&nbsp;Les réseaux sociaux dans le monde du sport&nbsp;».</p>
+      </div>
+    </div>
+
+    <div class="cert-label">Certifications</div>
+    <div class="cert-list">
+      <div class="cert-item">
+        <div class="cert-name">C1 DELE</div>
+        <div class="cert-meta">Instituto Cervantes &middot; Août 2026</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-name">Google AI</div>
+        <div class="cert-meta">Google &middot; Avr. 2026</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-name">C1 Advanced</div>
+        <div class="cert-meta">Cambridge Assessment International Education &middot; Juin 2024</div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-name">Certified Professional in Visual Design (Photoshop)</div>
+        <div class="cert-meta">Adobe &middot; Oct. 2023</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-eyebrow">PROJETS</div>
+    <div class="section-title">Des idées mises à l’épreuve.</div>
+    <p class="section-note">Un projet professionnel de reporting pour une organisation réelle et trois simulations développées pendant le Master IULM en Marketing et Communication du Sport.</p>
+    <div class="card-grid">
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">Juin 2026 &ndash; Juil. 2026</div>
+        <div class="card-title">Rapport de durabilité VSME/EFRAG</div>
+        <div class="card-subtitle">Bologna Sport Marathon SSD &middot; Université de Bologne</div>
+        <p class="card-description">Premier rapport de durabilité de l’organisation, rédigé selon la norme VSME publiée par l’EFRAG pour les PME&nbsp;: cartographie des activités, collecte des données ESG et rédaction du document, adaptés au contexte des événements sportifs de masse. Réalisé dans le cadre de la formation avancée «&nbsp;Sustainability Manager nello sport&nbsp;».</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">Nov. 2023 &ndash; Déc. 2023</div>
+        <div class="card-title">Activation sponsor de la Supercoupe</div>
+        <div class="card-subtitle">Lega Serie A x EA Sports &middot; Université IULM</div>
+        <p class="card-description">Plan d’activation pour EA Sports FC, sponsor titre de la Supercoupe d’Italie, avec des stratégies d’engagement des supporters à toutes les phases de l’événement.</p>
+      </div>
+
+      <div class="card accent-yellow">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">Nov. 2023 &ndash; Déc. 2023</div>
+        <div class="card-title">Concept «&nbsp;Timekeeper&nbsp;»</div>
+        <div class="card-subtitle">Lega Serie A x marque de luxe &middot; Université IULM</div>
+        <p class="card-description">Nouveau concept de sponsoring pour positionner une marque de luxe dans le football professionnel, en phase avec l’arrivée croissante des marques de luxe dans le sport.</p>
+      </div>
+
+      <div class="card accent-green">
+        <div class="card-accent-line"></div>
+        <div class="work-card-date">Oct. 2023 &ndash; Nov. 2023</div>
+        <div class="card-title">Business plan d’un nouveau stade</div>
+        <div class="card-subtitle">Inspiré du City Football Group &middot; Université IULM</div>
+        <p class="card-description">Business plan pour un nouveau stade appartenant au Palermo FC&nbsp;: analyse de benchmark, impact économique et environnemental, et modèle de gestion orienté vers l’autonomie financière.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-eyebrow">CONTACT</div>
+      <div class="contact-title">Parlons-en.</div>
+      <p class="contact-subtext">Pour des collaborations, des projets éditoriaux et des opportunités en communication, contenus et durabilité — en priorité dans le sport business et les médias.</p>
+
+      <div class="contact-grid">
+      <div class="contact-photo">
+        <img src="/danilo.jpg" alt="Danilo Buonpensiero" onerror="this.parentElement.style.display='none';">
+      </div>
+
+      <form id="contact-form">
+        <div>
+          <label for="c-name">Nom</label>
+          <input type="text" id="c-name" placeholder="Votre nom" required>
+        </div>
+        <div>
+          <label for="c-org">Entreprise / Organisation</label>
+          <input type="text" id="c-org" placeholder="Nom de l’organisation…">
+        </div>
+        <div class="field-full">
+          <label for="c-email">E-mail</label>
+          <input type="email" id="c-email" placeholder="Votre adresse e-mail" required>
+        </div>
+        <div class="field-full">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" placeholder="Parlez-moi de votre projet…" required></textarea>
+        </div>
+        <div class="field-full consent-row">
+          <label class="consent-label" for="c-consent">
+            <input type="checkbox" id="c-consent" required>
+            <span>J’ai lu et j’accepte la <a href="/fr/privacy.html" target="_blank" rel="noopener">politique de confidentialité</a>.</span>
+          </label>
+        </div>
+        <div class="contact-submit-wrap">
+          <button type="submit" class="btn-solid">ENVOYER LE MESSAGE</button>
+        </div>
+      </form>
+      </div>
+
+      <div class="booking-divider">
+        <div class="booking-title">Prenons rendez-vous.</div>
+        <p class="booking-subtext">Vous préférez en parler de vive voix&nbsp;? Réservez un premier appel.</p>
+        <a href="https://calendly.com/dbuonpensiero/30min" id="booking-link" class="btn-outline-light" target="_blank" rel="noopener">RÉSERVER UN APPEL</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer id="site-footer">
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/danilo-buonpensiero/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:dbuonpensiero@gmail.com">E-mail</a>
+    </div>
+    <p class="page-updated">Mis à jour en septembre 2026</p>
+  </footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const CONFIG = {
+    videoSrc: '/background-narrative.mp4',
+    maxFrameWidth: 960,
+    minFrames: 60,
+    maxFrames: 160,
+    samplesPerSecond: 15
+  };
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const loadingScreen = document.getElementById('loading-screen');
+  const loadingFill = document.getElementById('loading-bar-fill');
+  const heroCanvas = document.getElementById('hero-canvas');
+  const ctx = heroCanvas.getContext('2d');
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = 'high';
+  const scrollFill = document.getElementById('scroll-progress-fill');
+
+  let frames = [];
+  let currentFrameIndex = -1;
+  let lastRequestedIndex = -1;
+  let pendingFrame = null;
+
+  function resizeCanvas(){
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    heroCanvas.width = Math.round(window.innerWidth * dpr);
+    heroCanvas.height = Math.round(window.innerHeight * dpr);
+    if(currentFrameIndex >= 0) drawFrame(currentFrameIndex);
+  }
+
+  function drawFrame(index){
+    const bmp = frames[index];
+    if(!bmp) return false;
+    const cw = heroCanvas.width, ch = heroCanvas.height;
+    const scale = Math.max(cw / bmp.width, ch / bmp.height);
+    const dw = bmp.width * scale, dh = bmp.height * scale;
+    const dx = (cw - dw) / 2, dy = (ch - dh) / 2;
+    ctx.clearRect(0, 0, cw, ch);
+    ctx.drawImage(bmp, dx, dy, dw, dh);
+    return true;
+  }
+
+  // While frames are still arriving in the background, the exact requested
+  // index may not exist yet - fall back to whatever's closest so the canvas
+  // keeps tracking scroll instead of freezing until extraction catches up.
+  function nearestFilledIndex(target){
+    if(frames[target]) return target;
+    for(let d = 1; d < frames.length; d++){
+      if(frames[target - d]) return target - d;
+      if(frames[target + d]) return target + d;
+    }
+    return -1;
+  }
+
+  function requestDraw(index){
+    if(index === lastRequestedIndex) return;
+    lastRequestedIndex = index;
+    pendingFrame = index;
+    requestAnimationFrame(() => {
+      if(pendingFrame !== null){
+        const target = pendingFrame;
+        pendingFrame = null;
+        const source = frames[target] ? target : nearestFilledIndex(target);
+        if(source !== -1 && source !== currentFrameIndex && drawFrame(source)){
+          currentFrameIndex = source;
+        }
+      }
+    });
+  }
+
+  function seekTo(video, time){
+    return new Promise((resolve) => {
+      let done = false;
+      const finish = () => {
+        if(done) return;
+        done = true;
+        video.removeEventListener('seeked', handler);
+        clearTimeout(timer);
+        resolve();
+      };
+      const handler = () => finish();
+      const timer = setTimeout(finish, 300);
+      video.addEventListener('seeked', handler);
+      video.currentTime = time;
+    });
+  }
+
+  async function drawStaticFrame(seekFraction = 0.15){
+    const video = document.createElement('video');
+    video.src = CONFIG.videoSrc;
+    video.muted = true;
+    video.playsInline = true;
+    video.preload = 'auto';
+    video.style.position = 'fixed';
+    video.style.top = '0';
+    video.style.left = '0';
+    video.style.width = '2px';
+    video.style.height = '2px';
+    video.style.opacity = '0';
+    video.style.pointerEvents = 'none';
+    document.body.appendChild(video);
+
+    await new Promise((resolve, reject) => {
+      const guard = setTimeout(() => reject(new Error('video load timeout')), 6000);
+      video.addEventListener('loadedmetadata', () => { clearTimeout(guard); resolve(); }, { once:true });
+      video.addEventListener('error', () => { clearTimeout(guard); reject(new Error('video load error')); }, { once:true });
+    });
+
+    const duration = video.duration || 1;
+    await seekTo(video, Math.min(duration * seekFraction, Math.max(duration - 0.05, 0)));
+
+    const cw = heroCanvas.width, ch = heroCanvas.height;
+    const scale = Math.max(cw / video.videoWidth, ch / video.videoHeight);
+    const dw = video.videoWidth * scale, dh = video.videoHeight * scale;
+    const dx = (cw - dw) / 2, dy = (ch - dh) / 2;
+    ctx.clearRect(0, 0, cw, ch);
+    ctx.drawImage(video, dx, dy, dw, dh);
+
+    video.remove();
+  }
+
+  async function extractFrames(){
+    const video = document.createElement('video');
+    video.src = CONFIG.videoSrc;
+    video.muted = true;
+    video.playsInline = true;
+    video.preload = 'auto';
+    video.setAttribute('webkit-playsinline', '');
+    video.style.position = 'fixed';
+    video.style.top = '0';
+    video.style.left = '0';
+    video.style.width = '2px';
+    video.style.height = '2px';
+    video.style.opacity = '0';
+    video.style.pointerEvents = 'none';
+    document.body.appendChild(video);
+
+    await new Promise((resolve, reject) => {
+      const guard = setTimeout(() => reject(new Error('video load timeout')), 6000);
+      video.addEventListener('loadedmetadata', () => { clearTimeout(guard); resolve(); }, { once:true });
+      video.addEventListener('error', () => { clearTimeout(guard); reject(new Error('video load error')); }, { once:true });
+    });
+
+    const duration = video.duration || 1;
+    const aspect = (video.videoWidth || 16) / (video.videoHeight || 9);
+    const frameW = Math.min(CONFIG.maxFrameWidth, video.videoWidth || CONFIG.maxFrameWidth);
+    const frameH = Math.round(frameW / aspect);
+    const frameCount = Math.max(
+      CONFIG.minFrames,
+      Math.min(CONFIG.maxFrames, Math.round(duration * CONFIG.samplesPerSecond))
+    );
+
+    const off = document.createElement('canvas');
+    off.width = frameW;
+    off.height = frameH;
+    const offCtx = off.getContext('2d');
+
+    const targetTimes = [];
+    for(let i = 0; i < frameCount; i++){
+      targetTimes.push(frameCount > 1 ? (i / (frameCount - 1)) * duration : 0);
+    }
+
+    frames = new Array(frameCount);
+    const pending = [];
+    let nextIndex = 0;
+
+    function captureDueFrames(mediaTime){
+      while(nextIndex < targetTimes.length && mediaTime >= targetTimes[nextIndex] - 0.02){
+        offCtx.drawImage(video, 0, 0, frameW, frameH);
+        const idx = nextIndex;
+        pending.push(createImageBitmap(off).then((bmp) => { frames[idx] = bmp; }));
+        nextIndex++;
+        loadingFill.style.width = Math.round((nextIndex / frameCount) * 100) + '%';
+      }
+    }
+
+    // Decoding sequentially while playing is far faster than seeking to each
+    // frame individually (seeking forces the decoder back to the nearest
+    // keyframe every time), so we try playing back fast and sampling frames
+    // as they arrive. If that doesn't manage to capture everything (some
+    // browsers/hardware won't sustain a fast playback rate on a 4K source),
+    // fall back to the reliable seek-based method for whatever is missing.
+    try{
+      await new Promise((resolve) => {
+        const guard = setTimeout(resolve, 6000);
+
+        function finishIfDone(){
+          if(nextIndex >= targetTimes.length){
+            clearTimeout(guard);
+            resolve();
+          }
+        }
+
+        if(typeof video.requestVideoFrameCallback === 'function'){
+          const onFrame = (now, metadata) => {
+            captureDueFrames(metadata.mediaTime);
+            finishIfDone();
+            if(nextIndex < targetTimes.length) video.requestVideoFrameCallback(onFrame);
+          };
+          video.requestVideoFrameCallback(onFrame);
+        } else {
+          video.addEventListener('timeupdate', () => {
+            captureDueFrames(video.currentTime);
+            finishIfDone();
+          });
+        }
+
+        video.addEventListener('ended', () => {
+          captureDueFrames(duration);
+          clearTimeout(guard);
+          resolve();
+        }, { once:true });
+
+        video.playbackRate = 4;
+        video.play().catch(() => resolve());
+      });
+    } catch(e){ /* fast path failed - the seek fallback below covers it */ }
+
+    video.pause();
+
+    if(nextIndex < targetTimes.length){
+      for(let i = nextIndex; i < targetTimes.length; i++){
+        const t = targetTimes[i];
+        await seekTo(video, Math.min(t, Math.max(duration - 0.05, 0)));
+        offCtx.drawImage(video, 0, 0, frameW, frameH);
+        const idx = i;
+        const bitmap = await createImageBitmap(off);
+        frames[idx] = bitmap;
+        loadingFill.style.width = Math.round(((idx + 1) / frameCount) * 100) + '%';
+      }
+    }
+
+    await Promise.all(pending);
+    frames = frames.filter(Boolean);
+
+    video.remove();
+  }
+
+  function updateOverlays(scrollPct){
+    document.querySelectorAll('[data-start]').forEach((el) => {
+      const start = parseFloat(el.dataset.start);
+      const fadeInEnd = start + 5;
+      const holdEnd = start + 15;
+      const fadeOutEnd = start + 20;
+      let op = 0;
+      if(scrollPct < start) op = 0;
+      else if(scrollPct < fadeInEnd) op = (scrollPct - start) / 5;
+      else if(scrollPct < holdEnd) op = 1;
+      else if(scrollPct < fadeOutEnd) op = 1 - (scrollPct - holdEnd) / 5;
+      else op = 0;
+      el.style.opacity = Math.max(0, Math.min(1, op));
+    });
+  }
+
+  function initScroll(){
+    function updatePageProgress(){
+      const doc = document.documentElement;
+      const scrollTop = window.scrollY || doc.scrollTop;
+      const scrollHeight = doc.scrollHeight - window.innerHeight;
+      const pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      scrollFill.style.height = pct + '%';
+    }
+
+    window.addEventListener('scroll', updatePageProgress, { passive:true });
+    updatePageProgress();
+
+    if(prefersReducedMotion) return;
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    ScrollTrigger.create({
+      trigger: '#hero',
+      start: 'top top',
+      end: 'bottom bottom',
+      scrub: true,
+      onUpdate(self){
+        const progress = self.progress;
+        const frameIndex = Math.round(progress * (frames.length - 1));
+        requestDraw(frameIndex);
+        updateOverlays(progress * 100);
+      }
+    });
+  }
+
+  window.addEventListener('resize', () => {
+    resizeCanvas();
+    if(!prefersReducedMotion) ScrollTrigger.refresh();
+  });
+
+  const contactForm = document.getElementById('contact-form');
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = document.getElementById('c-name').value.trim();
+    const org = document.getElementById('c-org').value.trim();
+    const email = document.getElementById('c-email').value.trim();
+    const message = document.getElementById('c-message').value.trim();
+
+    const btn = contactForm.querySelector('button[type="submit"]');
+    const original = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'ENVOI EN COURS\u2026';
+
+    try{
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: '71969b0e-e00a-4608-8f3e-f7be325c971c',
+          subject: 'Message depuis le site' + (name ? ' \u2013 ' + name : ''),
+          name: name,
+          email: email,
+          entreprise: org,
+          message: message
+        })
+      });
+      const data = await res.json();
+
+      if(data.success){
+        btn.textContent = 'MESSAGE ENVOY\u00c9';
+        contactForm.reset();
+      } else {
+        throw new Error(data.message || 'Envoi \u00e9chou\u00e9');
+      }
+    } catch(err){
+      console.error('Contact form submission failed:', err);
+      btn.textContent = 'ERREUR, R\u00c9ESSAYEZ';
+    }
+
+    setTimeout(() => {
+      btn.textContent = original;
+      btn.disabled = false;
+    }, 3000);
+  });
+
+  function dismissLoadingScreen(){
+    if(loadingScreen.dataset.dismissed === '1') return;
+    loadingScreen.dataset.dismissed = '1';
+    loadingScreen.style.transition = 'opacity 1s ease';
+    loadingScreen.style.opacity = '0';
+    setTimeout(() => { loadingScreen.style.display = 'none'; }, 1000);
+  }
+
+  // Rete di sicurezza: sblocca comunque la schermata dopo 8s, qualunque cosa accada.
+  setTimeout(dismissLoadingScreen, 8000);
+
+  (async function init(){
+    resizeCanvas();
+
+    if(prefersReducedMotion){
+      try{
+        await drawStaticFrame();
+      } catch(err){
+        console.error('Static frame draw failed:', err);
+        ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--bg') || '#EDE4D3';
+        ctx.fillRect(0, 0, heroCanvas.width, heroCanvas.height);
+      }
+      initScroll();
+      dismissLoadingScreen();
+      return;
+    }
+
+    initScroll();
+
+    try{
+      await drawStaticFrame(0);
+    } catch(err){
+      console.error('First frame preview failed:', err);
+      ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--bg') || '#EDE4D3';
+      ctx.fillRect(0, 0, heroCanvas.width, heroCanvas.height);
+    }
+    dismissLoadingScreen();
+
+    try{
+      await extractFrames();
+    } catch(err){
+      console.error('Frame extraction failed:', err);
+    }
+
+    if(frames.length && currentFrameIndex === -1){
+      requestDraw(0);
+    }
+  })();
+});
+</script>
+
+</body>
+</html>
