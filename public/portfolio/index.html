@@ -455,6 +455,108 @@
     margin-top:9px;
   }
 
+  /* azioni del caso: download del documento e link esterno */
+  .case-actions{
+    display:flex; flex-wrap:wrap; align-items:center;
+    gap:18px 28px; margin-bottom:48px;
+  }
+  .btn-download{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:'Inter', sans-serif; font-size:11px;
+    text-transform:uppercase; letter-spacing:1.5px;
+    padding:16px 28px; background:var(--ink); color:var(--bg);
+    transition:background 0.25s ease, color 0.25s ease;
+  }
+  .btn-download:hover{ background:var(--yellow); color:var(--ink); }
+  .btn-download:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+  .btn-download .btn-meta{ opacity:0.65; }
+  .case-ext{
+    font-family:'Inter', sans-serif; font-size:13px; color:var(--ink);
+    border-bottom:1px solid rgba(10,10,10,0.3); padding-bottom:3px;
+    transition:border-color 0.25s ease, opacity 0.25s ease;
+  }
+  .case-ext:hover{ border-bottom-color:var(--ink); opacity:0.7; }
+  .case-ext .ext{ color:var(--ink-40); margin-left:5px; }
+
+  /* galleria foto 4:5: la copertina occupa due colonne e due righe,
+     le altre quattro le stanno accanto. Nessun ritaglio: ogni immagine
+     mantiene le proporzioni del file. */
+  .photo-gallery{
+    display:grid; grid-template-columns:repeat(4, minmax(0, 1fr));
+    gap:22px 14px; align-items:start; margin-bottom:48px;
+  }
+  .photo-gallery figure{ margin:0; }
+  .photo-gallery .pg-cover{ grid-column:span 2; grid-row:span 2; }
+  .pg-link{ display:block; cursor:zoom-in; }
+  .pg-link img{
+    display:block; width:100%; height:auto;
+    background:var(--bg-soft); border:1px solid rgba(10,10,10,0.1);
+    transition:opacity 0.25s ease;
+  }
+  .pg-link:hover img{ opacity:0.85; }
+  .pg-link:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+  .photo-gallery figcaption{
+    font-family:'Inter', sans-serif; font-size:11px; line-height:1.5;
+    color:var(--ink-60); margin-top:9px;
+  }
+
+  .case-quote{
+    font-family:'Cormorant Garamond', serif; font-style:italic;
+    font-size:28px; font-weight:500; line-height:1.3;
+    max-width:32ch; padding-left:22px;
+    border-left:3px solid var(--yellow);
+  }
+
+  /* lightbox */
+  .lightbox{
+    width:100%; height:100%; max-width:none; max-height:none;
+    margin:0; padding:0; border:0;
+    background:rgba(10,10,10,0.95); color:var(--bg);
+  }
+  .lightbox[open]{ display:flex; align-items:center; justify-content:center; }
+  .lightbox::backdrop{ background:rgba(10,10,10,0.95); }
+  .lb-figure{
+    margin:0; display:flex; flex-direction:column; align-items:center;
+    max-width:calc(100vw - 160px);
+  }
+  .lb-img{
+    display:block; width:auto; height:auto; max-width:100%;
+    max-height:calc(100vh - 130px); max-height:calc(100dvh - 130px);
+  }
+  .lb-caption{
+    font-family:'Inter', sans-serif; font-size:13px; line-height:1.5;
+    color:rgba(237,228,211,0.75); margin-top:14px; text-align:center;
+    max-width:60ch;
+  }
+  .lb-count{
+    position:fixed; top:26px; left:28px;
+    font-family:'Inter', sans-serif; font-size:11px; letter-spacing:1.5px;
+    color:rgba(237,228,211,0.6);
+  }
+  .lb-btn{
+    position:fixed; width:48px; height:48px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    background:transparent; color:var(--bg);
+    border:1px solid rgba(237,228,211,0.35);
+    font-family:'Inter', sans-serif; font-size:20px; line-height:1;
+    cursor:pointer; transition:background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  }
+  .lb-btn:hover, .lb-btn:focus-visible{ background:var(--yellow); color:var(--ink); border-color:var(--yellow); outline:none; }
+  .lb-close{ top:14px; right:18px; font-size:26px; }
+  .lb-prev{ left:24px; top:50%; transform:translateY(-50%); }
+  .lb-next{ right:24px; top:50%; transform:translateY(-50%); }
+
+  @media (max-width:600px){
+    .photo-gallery{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
+    .photo-gallery .pg-cover{ grid-column:1 / -1; grid-row:auto; }
+    .case-quote{ font-size:23px; }
+    .lb-figure{ max-width:calc(100vw - 24px); }
+    .lb-img{ max-height:calc(100vh - 190px); max-height:calc(100dvh - 190px); }
+    .lb-prev, .lb-next{ top:auto; bottom:18px; transform:none; }
+    .lb-prev{ left:calc(50% - 60px); }
+    .lb-next{ right:calc(50% - 60px); }
+  }
+
   /* ---------- CTA ---------- */
   #page-cta{
     background:var(--ink);
@@ -1151,22 +1253,87 @@
         <h2 class="sector-title">Il banco di prova.</h2>
         <p class="sector-intro">Un progetto professionale di rendicontazione per una societ&agrave; reale e tre simulazioni sviluppate durante il Master IULM in Marketing e Comunicazione dello Sport, dove ho applicato gli stessi metodi su brief costruiti a tavolino.</p>
       </div>
-      <article class="case">
+      <article class="case" id="report-bologna-marathon">
         <div class="case-head">
-          <div class="case-client">Report di sostenibilit&agrave; VSME/EFRAG</div>
+          <div class="case-client">Report di sostenibilit&agrave; Bologna Marathon</div>
           <div class="case-role">Bologna Sport Marathon SSD &middot; Universit&agrave; di Bologna</div>
           <div class="case-period">Giu 2026 &rarr; Lug 2026</div>
         </div>
         <div class="case-body">
-          <div class="case-label">Cosa ho fatto</div>
+          <div class="story-block">
+            <div class="story-h">Il progetto</div>
+            <p>Il primo report di sostenibilit&agrave; della Termal Bologna Marathon, edizione 2026. &Egrave; la prima tra le grandi maratone a prendere a riferimento lo standard VSME di EFRAG (Modulo Base).</p>
+          </div>
+          <div class="story-block">
+            <div class="story-h">Il mio ruolo</div>
+            <p>Ho redatto il report insieme al team di Bologna Marathon: raccolta e verifica dei dati, calcolo delle emissioni Scope 1, 2 e 3, e il lavoro per trasformare i numeri in un racconto leggibile anche da chi non si occupa di sostenibilit&agrave;.</p>
+          </div>
+          <div class="story-block">
+            <div class="story-h">Come &egrave; nato</div>
+            <p>Il report &egrave; nato come project work del Corso di Alta Formazione &laquo;Sustainability Manager nello sport&raquo; (DiSA &ndash; Universit&agrave; di Bologna, febbraio&ndash;luglio 2026), con la supervisione del prof. Maurizio Marano. Al corso ho partecipato vincendo la borsa di studio finanziata da Bologna Marathon.</p>
+          </div>
+          <div class="story-block">
+            <div class="story-h">Il risultato</div>
+            <p>Bologna Marathon lo ha pubblicato come documento ufficiale il 2 dicembre 2026. Il giorno prima l&rsquo;ho presentato con la presidente Teresa Lopilato al seminario &laquo;Lo sport e la sostenibilit&agrave; a Bologna&raquo;, al Dipartimento di Scienze Aziendali dell&rsquo;Universit&agrave; di Bologna.</p>
+          </div>
+
+          <div class="metrics">
+            <div class="metric"><span class="metric-num">11.917</span><span class="metric-label">iscritti all&rsquo;edizione 2026, tra gare competitive, City Run e Kids Run</span></div>
+            <div class="metric"><span class="metric-num">99,8%</span><span class="metric-label">dell&rsquo;impronta climatica viene dai viaggi dei partecipanti: circa 940 t di CO&#8322;e, contro circa 2 t delle attivit&agrave; dirette</span></div>
+            <div class="metric"><span class="metric-num">4,6&ndash;7,3 MLN&nbsp;&euro;</span><span class="metric-label">indotto economico stimato per il territorio</span></div>
+            <div class="metric"><span class="metric-num">7.600</span><span class="metric-label">ore donate da 446 volontari</span></div>
+            <div class="metric"><span class="metric-num">93,5%</span><span class="metric-label">dei rifiuti raccolti in modo differenziato</span></div>
+            <div class="metric"><span class="metric-num">100.000</span><span class="metric-label">bottigliette di plastica monouso risparmiate</span></div>
+          </div>
+
+          <div class="story-block">
+            <div class="story-h">Cosa mi dicono i dati</div>
+            <ul class="case-list">
+              <li><strong>La leva vera &egrave; la mobilit&agrave;.</strong> Le attivit&agrave; dirette dell&rsquo;organizzazione valgono lo 0,2% dell&rsquo;impronta: per ridurre le emissioni bisogna lavorare su come i partecipanti arrivano a Bologna, non solo su ci&ograve; che accade lungo il percorso.</li>
+              <li><strong>La sostenibilit&agrave; &egrave; anche sociale.</strong> La City Run benefica ha raccolto 15.000 euro per un progetto di ricerca dell&rsquo;Universit&agrave; di Bologna.</li>
+              <li><strong>Una baseline per le prossime edizioni.</strong> Questo primo report fissa il punto di partenza su cui misurare i progressi degli anni a venire.</li>
+            </ul>
+          </div>
+
+          <div class="case-actions">
+            <a class="btn-download" href="/docs/report-sostenibilita-bologna-marathon-2026.pdf" target="_blank" rel="noopener" type="application/pdf"><span aria-hidden="true">&darr;</span> Scarica il report <span class="btn-meta">(PDF, 4,2 MB)</span></a>
+            <a class="case-ext" href="https://www.bolognamarathon.run/news-report-sostenibilita-termal-bologna-marathon" target="_blank" rel="noopener">La notizia sul sito di Bologna Marathon<span class="ext">&#8599;</span></a>
+          </div>
+
+          <div class="case-label">Competenze</div>
           <ul class="case-list">
-          <li>Primo report di sostenibilit&agrave; della societ&agrave;, redatto secondo lo standard VSME pubblicato da EFRAG per le piccole e medie imprese.</li>
-          <li>Ciclo completo di rendicontazione: mappatura delle attivit&agrave; dell&rsquo;organizzazione e raccolta sistematica dei dati ambientali, sociali e di governance.</li>
-          <li>Selezione degli indicatori pertinenti al perimetro e interlocuzione con le funzioni interne per la validazione delle informazioni.</li>
-          <li>Redazione del documento e impostazione narrativa dei contenuti.</li>
-          <li>Adattamento degli indicatori al contesto degli eventi sportivi di massa, dove la rendicontazione &egrave; ancora poco diffusa: mobilit&agrave; dei partecipanti, gestione dei rifiuti sul percorso, impatto sul territorio e ricadute sociali sulla comunit&agrave; locale.</li>
-          <li>Realizzato nell&rsquo;ambito del Corso di Alta Formazione &laquo;Sustainability Manager nello sport&raquo; dell&rsquo;Universit&agrave; di Bologna, per una societ&agrave; sportiva reale.</li>
+          <li>Rendicontazione di sostenibilit&agrave; con riferimento allo standard VSME (EFRAG, Modulo Base)</li>
+          <li>Calcolo delle emissioni Scope 1, 2 e 3</li>
+          <li>Raccolta e verifica dei dati</li>
+          <li>Data storytelling</li>
+          <li>Comunicazione della sostenibilit&agrave;</li>
           </ul>
+
+          <div class="case-label">Il seminario</div>
+          <div class="photo-gallery">
+            <figure class="pg-cover">
+              <a class="pg-link" href="/images/portfolio/bm-seminario-1-relatori.jpg"><img src="/images/portfolio/bm-seminario-1-relatori-480.jpg" srcset="/images/portfolio/bm-seminario-1-relatori-480.jpg 480w, /images/portfolio/bm-seminario-1-relatori.jpg 880w" sizes="(max-width:600px) 100vw, 440px" width="880" height="1100" alt="Danilo Buonpensiero e Teresa Lopilato al tavolo dei relatori; sullo schermo la slide del report con il 93,5% di raccolta differenziata" loading="lazy" decoding="async"></a>
+              <figcaption>Con la presidente Teresa Lopilato: sullo schermo il 93,5% di raccolta differenziata</figcaption>
+            </figure>
+            <figure>
+              <a class="pg-link" href="/images/portfolio/bm-seminario-2-intervento.jpg"><img src="/images/portfolio/bm-seminario-2-intervento-480.jpg" srcset="/images/portfolio/bm-seminario-2-intervento-480.jpg 480w, /images/portfolio/bm-seminario-2-intervento.jpg 880w" sizes="(max-width:600px) 50vw, 220px" width="880" height="1100" alt="Danilo Buonpensiero durante l&rsquo;intervento al seminario" loading="lazy" decoding="async"></a>
+              <figcaption>Durante il mio intervento al seminario &laquo;Lo sport e la sostenibilit&agrave; a Bologna&raquo;</figcaption>
+            </figure>
+            <figure>
+              <a class="pg-link" href="/images/portfolio/bm-seminario-3-runtogreen.jpg"><img src="/images/portfolio/bm-seminario-3-runtogreen-480.jpg" srcset="/images/portfolio/bm-seminario-3-runtogreen-480.jpg 480w, /images/portfolio/bm-seminario-3-runtogreen.jpg 880w" sizes="(max-width:600px) 50vw, 220px" width="880" height="1100" alt="Teresa Lopilato presenta la slide sul progetto RunToGreen" loading="lazy" decoding="async"></a>
+              <figcaption>Teresa Lopilato presenta il percorso RunToGreen</figcaption>
+            </figure>
+            <figure>
+              <a class="pg-link" href="/images/portfolio/bm-seminario-4-aula.jpg"><img src="/images/portfolio/bm-seminario-4-aula-480.jpg" srcset="/images/portfolio/bm-seminario-4-aula-480.jpg 480w, /images/portfolio/bm-seminario-4-aula.jpg 880w" sizes="(max-width:600px) 50vw, 220px" width="880" height="1100" alt="L&rsquo;aula del Dipartimento di Scienze Aziendali dell&rsquo;Universit&agrave; di Bologna durante il seminario" loading="lazy" decoding="async"></a>
+              <figcaption>L&rsquo;aula del Dipartimento di Scienze Aziendali</figcaption>
+            </figure>
+            <figure>
+              <a class="pg-link" href="/images/portfolio/bm-seminario-5-locandina.jpg"><img src="/images/portfolio/bm-seminario-5-locandina-480.jpg" srcset="/images/portfolio/bm-seminario-5-locandina-480.jpg 480w, /images/portfolio/bm-seminario-5-locandina.jpg 880w" sizes="(max-width:600px) 50vw, 220px" width="880" height="1100" alt="Locandina del seminario &laquo;Lo sport e la sostenibilit&agrave; a Bologna&raquo;, 1&deg; dicembre 2026" loading="lazy" decoding="async"></a>
+              <figcaption>La locandina del seminario, 1&deg; dicembre 2026</figcaption>
+            </figure>
+          </div>
+
+          <p class="case-quote">Senza misura, la sostenibilit&agrave; resta un racconto. Con la misura diventa una scelta.</p>
         </div>
       </article>
       <article class="case">
@@ -1256,8 +1423,61 @@
       <a href="https://www.linkedin.com/in/danilo-buonpensiero/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:dbuonpensiero@gmail.com">Email</a>
     </div>
-    <p class="page-updated">Aggiornato a novembre 2026</p>
+    <p class="page-updated">Aggiornato a dicembre 2026</p>
   </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Foto del seminario">
+    <span class="lb-count" aria-live="polite"></span>
+    <figure class="lb-figure"><img class="lb-img" alt=""><figcaption class="lb-caption"></figcaption></figure>
+    <button class="lb-btn lb-close" type="button" aria-label="Chiudi">&times;</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Foto precedente">&larr;</button>
+    <button class="lb-btn lb-next" type="button" aria-label="Foto successiva">&rarr;</button>
+  </dialog>
+
+  <script>
+  (function(){
+    var dlg = document.getElementById('lightbox');
+    var links = [].slice.call(document.querySelectorAll('.pg-link'));
+    if (!dlg || !links.length || typeof dlg.showModal !== 'function') return;
+    var img = dlg.querySelector('.lb-img'), cap = dlg.querySelector('.lb-caption'),
+        cnt = dlg.querySelector('.lb-count'), cur = 0, opener = null, x0 = null;
+    function show(n){
+      cur = (n + links.length) % links.length;
+      var a = links[cur], fc = a.parentNode.querySelector('figcaption');
+      img.src = a.getAttribute('href');
+      img.alt = a.querySelector('img').alt;
+      cap.textContent = fc ? fc.textContent : '';
+      cnt.textContent = (cur + 1) + ' / ' + links.length;
+      new Image().src = links[(cur + 1) % links.length].getAttribute('href');
+    }
+    links.forEach(function(a, n){
+      a.addEventListener('click', function(e){
+        e.preventDefault(); opener = a; show(n);
+        document.documentElement.style.overflow = 'hidden';
+        dlg.showModal();
+      });
+    });
+    dlg.querySelector('.lb-close').addEventListener('click', function(){ dlg.close(); });
+    dlg.querySelector('.lb-prev').addEventListener('click', function(){ show(cur - 1); });
+    dlg.querySelector('.lb-next').addEventListener('click', function(){ show(cur + 1); });
+    dlg.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
+    });
+    dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
+    dlg.addEventListener('touchend', function(e){
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 45) show(cur + (dx < 0 ? 1 : -1));
+    }, {passive:true});
+    dlg.addEventListener('close', function(){
+      document.documentElement.style.overflow = '';
+      img.removeAttribute('src');
+      if (opener) opener.focus();
+    });
+  })();
+  </script>
 
 </body>
 </html>
