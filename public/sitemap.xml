@@ -3,6 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.danilobuonpensiero.com/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
@@ -12,6 +13,7 @@
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/en/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
@@ -21,6 +23,7 @@
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/es/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
@@ -30,6 +33,7 @@
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/fr/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/"/>
@@ -39,6 +43,7 @@
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/portfolio/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
@@ -48,6 +53,7 @@
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/en/portfolio/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
@@ -57,6 +63,7 @@
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/es/portfolio/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
@@ -66,6 +73,7 @@
   </url>
   <url>
     <loc>https://www.danilobuonpensiero.com/fr/portfolio/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://www.danilobuonpensiero.com/portfolio/"/>
