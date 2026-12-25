@@ -20,6 +20,9 @@
       if (k) {
         sessionStorage.setItem('connect-k', k);
         history.replaceState(null, '', location.pathname);
+        // First arrival from the QR code: a phone not set to Italian gets the English page.
+        var lang = (navigator.language || 'it').slice(0, 2).toLowerCase();
+        if (lang !== 'it' && location.pathname === '/connect/') location.replace('/en/connect/');
       }
     } catch (e) {}
   })();
@@ -42,6 +45,16 @@
   html, body{ background:var(--bg); color:var(--ink); font-family:var(--sans); overflow-x:clip; }
   body{ min-height:100svh; display:flex; align-items:center; justify-content:center; padding:48px 24px; }
   a{ color:inherit; text-decoration:none; }
+
+  .lang{
+    position:fixed; top:20px; right:24px; display:flex; gap:4px;
+    font-size:13px; font-weight:500;
+  }
+  .lang a, .lang span{ padding:8px 10px; border-radius:999px; }
+  .lang a{ color:var(--ink-60); transition:color .2s ease; }
+  .lang a:hover{ color:var(--ink); }
+  .lang a:focus-visible{ outline:2px solid var(--ink); outline-offset:2px; transition:none; }
+  .lang span{ background:var(--ink); color:var(--bg); }
 
   .card{ width:100%; max-width:400px; text-align:center; }
   .photo{
@@ -81,20 +94,24 @@
 </style>
 </head>
 <body>
+<nav class="lang" aria-label="Lingua">
+  <span aria-current="true">IT</span>
+  <a href="/en/connect/" hreflang="en" lang="en" aria-label="English version">EN</a>
+</nav>
 <main class="card">
   <img class="photo" src="/danilo.jpg" width="132" height="132" alt="Danilo Buonpensiero">
   <h1>Danilo Buonpensiero</h1>
   <p class="role">Communication &amp; PR Specialist</p>
-  <p class="intro" data-t="intro">Comunicazione, ufficio stampa e contenuti nello sport.</p>
+  <p class="intro">Comunicazione, ufficio stampa e contenuti nello sport.</p>
 
   <nav class="actions" aria-label="Contatti">
-    <a class="btn btn-primary" id="save" href="/connect/danilo-buonpensiero.vcf" data-t="save">Salva il contatto</a>
-    <a class="btn" href="/portfolio/" data-t="portfolio">Portfolio</a>
+    <a class="btn btn-primary" id="save" href="/connect/danilo-buonpensiero.vcf">Salva il contatto</a>
+    <a class="btn" href="/portfolio/">Portfolio</a>
     <a class="btn" href="https://www.linkedin.com/in/danilo-buonpensiero/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="mailto:dbuonpensiero@gmail.com" data-t="email">Scrivimi una email</a>
+    <a class="btn" href="mailto:dbuonpensiero@gmail.com">Scrivimi una email</a>
   </nav>
 
-  <p class="foot"><a href="/" id="site" data-t="site">Vai al sito</a></p>
+  <p class="foot"><a href="/">Vai al sito</a></p>
 </main>
 
 <script>
@@ -102,20 +119,6 @@
     var k = null;
     try { k = sessionStorage.getItem('connect-k'); } catch (e) {}
     if (k) document.getElementById('save').href = '/connect/danilo-buonpensiero.vcf?k=' + encodeURIComponent(k);
-
-    var T = {
-      en: { intro: 'Communication, press office and content in sport.', save: 'Save contact', portfolio: 'Portfolio', email: 'Send me an email', site: 'Visit the website', home: '/en/', nav: 'Contacts' },
-      es: { intro: 'Comunicación, prensa y contenidos en el deporte.', save: 'Guardar contacto', portfolio: 'Portfolio', email: 'Escríbeme un email', site: 'Ir a la web', home: '/es/', nav: 'Contactos' },
-      fr: { intro: 'Communication, relations presse et contenus dans le sport.', save: 'Enregistrer le contact', portfolio: 'Portfolio', email: 'M’écrire un e-mail', site: 'Voir le site', home: '/fr/', nav: 'Contacts' }
-    };
-    var lang = (navigator.language || 'it').slice(0, 2).toLowerCase();
-    var t = T[lang];
-    if (!t) return;
-    document.documentElement.lang = lang;
-    document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t[el.getAttribute('data-t')]; });
-    document.getElementById('site').href = t.home;
-    document.querySelector('.actions').setAttribute('aria-label', t.nav);
-    document.querySelector('a[href="/portfolio/"]').href = '/' + lang + '/portfolio/';
   })();
 </script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
