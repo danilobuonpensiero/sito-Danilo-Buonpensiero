@@ -10,19 +10,15 @@
 <meta name="theme-color" content="#EDE4D3">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script>
-  // The QR code carries a key (?k=...) that unlocks the phone number in the
-  // contact card. Keep it for this visit only and take it out of the address
-  // bar, so a shared link or a screenshot of the page does not pass it on.
+  // The QR code on the business card links to /connect/?qr=1. On that first
+  // arrival a phone not set to Italian gets the English page; the IT/EN
+  // switch lets anyone change afterwards.
   (function () {
     try {
-      var p = new URLSearchParams(location.search);
-      var k = p.get('k');
-      if (k) {
-        sessionStorage.setItem('connect-k', k);
-        history.replaceState(null, '', location.pathname);
-        // First arrival from the QR code: a phone not set to Italian gets the English page.
+      if (new URLSearchParams(location.search).has('qr')) {
         var lang = (navigator.language || 'it').slice(0, 2).toLowerCase();
         if (lang !== 'it' && location.pathname === '/connect/') location.replace('/en/connect/');
+        else history.replaceState(null, '', location.pathname);
       }
     } catch (e) {}
   })();
@@ -105,8 +101,7 @@
   <p class="intro">Comunicazione, ufficio stampa e contenuti nello sport.</p>
 
   <nav class="actions" aria-label="Contatti">
-    <a class="btn btn-primary" id="save" href="/connect/danilo-buonpensiero.vcf">Salva il contatto</a>
-    <a class="btn" href="/portfolio/">Portfolio</a>
+    <a class="btn btn-primary" href="/portfolio/">Portfolio</a>
     <a class="btn" href="https://www.linkedin.com/in/danilo-buonpensiero/" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn" href="mailto:dbuonpensiero@gmail.com">Scrivimi una email</a>
   </nav>
@@ -114,13 +109,6 @@
   <p class="foot"><a href="/">Vai al sito</a></p>
 </main>
 
-<script>
-  (function () {
-    var k = null;
-    try { k = sessionStorage.getItem('connect-k'); } catch (e) {}
-    if (k) document.getElementById('save').href = '/connect/danilo-buonpensiero.vcf?k=' + encodeURIComponent(k);
-  })();
-</script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
