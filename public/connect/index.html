@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danilo Buonpensiero | Contatti</title>
+<meta name="description" content="Danilo Buonpensiero, Communication &amp; PR Specialist nello sport: portfolio, LinkedIn e contatti.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#EDE4D3">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>
+  // The QR code carries a key (?k=...) that unlocks the phone number in the
+  // contact card. Keep it for this visit only and take it out of the address
+  // bar, so a shared link or a screenshot of the page does not pass it on.
+  (function () {
+    try {
+      var p = new URLSearchParams(location.search);
+      var k = p.get('k');
+      if (k) {
+        sessionStorage.setItem('connect-k', k);
+        history.replaceState(null, '', location.pathname);
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#EDE4D3;
+    --bg-soft:#F5EFE3;
+    --ink:#0A0A0A;
+    --yellow:#FFE500;
+    --ink-60:rgba(10,10,10,0.6);
+    --ink-15:rgba(10,10,10,0.15);
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Inter', system-ui, sans-serif;
+  }
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html, body{ background:var(--bg); color:var(--ink); font-family:var(--sans); overflow-x:clip; }
+  body{ min-height:100svh; display:flex; align-items:center; justify-content:center; padding:48px 24px; }
+  a{ color:inherit; text-decoration:none; }
+
+  .card{ width:100%; max-width:400px; text-align:center; }
+  .photo{
+    display:block; width:132px; height:132px; margin:0 auto 28px;
+    border-radius:50%; object-fit:cover; object-position:50% 25%;
+    background:var(--bg-soft);
+  }
+  h1{
+    font-family:var(--serif); font-weight:500; font-size:40px; line-height:1.05;
+    overflow-wrap:break-word;
+  }
+  .role{ margin-top:10px; font-size:15px; font-weight:500; }
+  .intro{ margin:16px auto 0; max-width:32ch; font-size:16px; line-height:1.5; color:var(--ink-60); }
+
+  .actions{ margin-top:36px; display:grid; gap:12px; }
+  .btn{
+    display:block; padding:17px 20px; border-radius:999px;
+    font-size:16px; font-weight:500;
+    border:1px solid var(--ink);
+    transition:background-color .2s ease, color .2s ease, transform .2s ease;
+  }
+  .btn:hover{ background:var(--ink); color:var(--bg); }
+  .btn:active{ transform:scale(.98); }
+  .btn:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; transition:none; }
+  .btn-primary{ background:var(--yellow); border-color:var(--yellow); font-weight:600; }
+  .btn-primary:hover{ background:var(--ink); border-color:var(--ink); color:var(--yellow); }
+
+  .foot{ margin-top:40px; font-size:14px; color:var(--ink-60); }
+  .foot a{ text-decoration:underline; text-underline-offset:3px; }
+  .foot a:hover{ color:var(--ink); }
+  .foot a:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+
+  @media (prefers-reduced-motion: reduce){
+    .btn{ transition:none; }
+    .btn:active{ transform:none; }
+  }
+</style>
+</head>
+<body>
+<main class="card">
+  <img class="photo" src="/danilo.jpg" width="132" height="132" alt="Danilo Buonpensiero">
+  <h1>Danilo Buonpensiero</h1>
+  <p class="role">Communication &amp; PR Specialist</p>
+  <p class="intro" data-t="intro">Comunicazione, ufficio stampa e contenuti nello sport.</p>
+
+  <nav class="actions" aria-label="Contatti">
+    <a class="btn btn-primary" id="save" href="/connect/danilo-buonpensiero.vcf" data-t="save">Salva il contatto</a>
+    <a class="btn" href="/portfolio/" data-t="portfolio">Portfolio</a>
+    <a class="btn" href="https://www.linkedin.com/in/danilo-buonpensiero/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="mailto:dbuonpensiero@gmail.com" data-t="email">Scrivimi una email</a>
+  </nav>
+
+  <p class="foot"><a href="/" id="site" data-t="site">Vai al sito</a></p>
+</main>
+
+<script>
+  (function () {
+    var k = null;
+    try { k = sessionStorage.getItem('connect-k'); } catch (e) {}
+    if (k) document.getElementById('save').href = '/connect/danilo-buonpensiero.vcf?k=' + encodeURIComponent(k);
+
+    var T = {
+      en: { intro: 'Communication, press office and content in sport.', save: 'Save contact', portfolio: 'Portfolio', email: 'Send me an email', site: 'Visit the website', home: '/en/', nav: 'Contacts' },
+      es: { intro: 'Comunicación, prensa y contenidos en el deporte.', save: 'Guardar contacto', portfolio: 'Portfolio', email: 'Escríbeme un email', site: 'Ir a la web', home: '/es/', nav: 'Contactos' },
+      fr: { intro: 'Communication, relations presse et contenus dans le sport.', save: 'Enregistrer le contact', portfolio: 'Portfolio', email: 'M’écrire un e-mail', site: 'Voir le site', home: '/fr/', nav: 'Contacts' }
+    };
+    var lang = (navigator.language || 'it').slice(0, 2).toLowerCase();
+    var t = T[lang];
+    if (!t) return;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t[el.getAttribute('data-t')]; });
+    document.getElementById('site').href = t.home;
+    document.querySelector('.actions').setAttribute('aria-label', t.nav);
+    document.querySelector('a[href="/portfolio/"]').href = '/' + lang + '/portfolio/';
+  })();
+</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
