@@ -11,14 +11,14 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script>
   // The QR code on the business card links to /connect/?k=<key>. The key
-  // unlocks the CV download (checked on the server) and is kept for this visit
-  // only, then taken out of the address bar so a shared link does not pass it
+  // unlocks the CV download (checked on the server) and is remembered on this
+  // device, then taken out of the address bar so a shared link does not pass it
   // on. On that first arrival a phone not set to Italian gets the English page.
   (function () {
     try {
       var p = new URLSearchParams(location.search);
       if (!p.has('k') && !p.has('qr')) return;
-      if (p.get('k')) sessionStorage.setItem('connect-k', p.get('k'));
+      if (p.get('k')) localStorage.setItem('connect-k', p.get('k'));
       var lang = (navigator.language || 'it').slice(0, 2).toLowerCase();
       if (lang !== 'it' && location.pathname === '/connect/') location.replace('/en/connect/');
       else history.replaceState(null, '', location.pathname);
@@ -117,7 +117,7 @@
 <script>
   (function () {
     var k = null;
-    try { k = sessionStorage.getItem('connect-k'); } catch (e) {}
+    try { k = localStorage.getItem('connect-k'); } catch (e) {}
     if (!k) return;
     var cv = document.getElementById('cv');
     cv.href += '?k=' + encodeURIComponent(k);
