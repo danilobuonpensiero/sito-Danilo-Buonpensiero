@@ -10,16 +10,18 @@
 <meta name="theme-color" content="#EDE4D3">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script>
-  // The QR code on the business card links to /connect/?qr=1. On that first
-  // arrival a phone not set to Italian gets the English page; the IT/EN
-  // switch lets anyone change afterwards.
+  // The QR code on the business card links to /connect/?k=<key>. The key
+  // unlocks the CV download (checked on the server) and is kept for this visit
+  // only, then taken out of the address bar so a shared link does not pass it
+  // on. On that first arrival a phone not set to Italian gets the English page.
   (function () {
     try {
-      if (new URLSearchParams(location.search).has('qr')) {
-        var lang = (navigator.language || 'it').slice(0, 2).toLowerCase();
-        if (lang !== 'it' && location.pathname === '/connect/') location.replace('/en/connect/');
-        else history.replaceState(null, '', location.pathname);
-      }
+      var p = new URLSearchParams(location.search);
+      if (!p.has('k') && !p.has('qr')) return;
+      if (p.get('k')) sessionStorage.setItem('connect-k', p.get('k'));
+      var lang = (navigator.language || 'it').slice(0, 2).toLowerCase();
+      if (lang !== 'it' && location.pathname === '/connect/') location.replace('/en/connect/');
+      else history.replaceState(null, '', location.pathname);
     } catch (e) {}
   })();
 </script>
@@ -32,6 +34,7 @@
     --bg-soft:#F5EFE3;
     --ink:#0A0A0A;
     --yellow:#FFE500;
+    --gold:#E2AE52;
     --ink-60:rgba(10,10,10,0.6);
     --ink-15:rgba(10,10,10,0.15);
     --serif:'Cormorant Garamond', Georgia, serif;
@@ -57,6 +60,7 @@
     display:block; width:132px; height:132px; margin:0 auto 28px;
     border-radius:50%; object-fit:cover; object-position:50% 25%;
     background:var(--bg-soft);
+    border:3px solid var(--gold);
   }
   h1{
     font-family:var(--serif); font-weight:500; font-size:40px; line-height:1.05;
@@ -72,6 +76,7 @@
     border:1px solid var(--ink);
     transition:background-color .2s ease, color .2s ease, transform .2s ease;
   }
+  .btn[hidden]{ display:none; }
   .btn:hover{ background:var(--ink); color:var(--bg); }
   .btn:active{ transform:scale(.98); }
   .btn:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; transition:none; }
@@ -102,12 +107,23 @@
 
   <nav class="actions" aria-label="Contact">
     <a class="btn btn-primary" href="/en/portfolio/">Portfolio</a>
+    <a class="btn" id="cv" href="/connect/cv/en.pdf" hidden>Download my CV</a>
     <a class="btn" href="https://www.linkedin.com/in/danilo-buonpensiero/" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn" href="mailto:dbuonpensiero@gmail.com">Send me an email</a>
   </nav>
 
   <p class="foot"><a href="/en/">Visit the website</a></p>
 </main>
+<script>
+  (function () {
+    var k = null;
+    try { k = sessionStorage.getItem('connect-k'); } catch (e) {}
+    if (!k) return;
+    var cv = document.getElementById('cv');
+    cv.href += '?k=' + encodeURIComponent(k);
+    cv.hidden = false;
+  })();
+</script>
 
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
